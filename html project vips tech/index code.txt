@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Link</title>
+</head>
+<body>
+
+<h2>Go to another website</h2>
+
+<a href="sample.html">Click here to visit sample page </a>
+
+</body>
+</html>
